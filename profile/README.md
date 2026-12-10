@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="../assets/mammoth-3d-banner.png" alt="mammoth-3D — Behemoth gantry" width="100%">
+  <img src="https://github.com/mammoth-3D/.github/blob/main/profile/assets/mammoth-3d-banner.png" alt="mammoth-3D — Behemoth gantry" width="100%">
 </p>
 
 <p align="center">

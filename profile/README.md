@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://github.com/mammoth-3D/Mammoth-FDM-MODs">Projects &amp; Files</a> ·
-  <a href="https://github.com/mammoth-3D/docs">Documentation</a> ·
+  <a href="https://docs.mammoth-3d.ch">Documentation</a> ·
   <a href="https://github.com/mammoth-3D/mammoth-3D-UserMods">Community Mods</a> ·
   <a href="https://github.com/mammoth-3D/How-Your-Support-Helps-Mammoth3D">Support the Project</a>
 </p>
@@ -19,14 +19,14 @@
 
 We design and share modifications for 3D printers, with projects for Voron, VZBot and Rat Rig builds.
 
-### Behemoth gantry
+### behemoth gantry
 
-Our Behemoth gantry project is in development. The banner above shows the design; build documentation and an interactive assembly guide are planned.
+Our behemoth gantry project is in development. The banner above shows the design; build documentation and an interactive assembly guide are planned.
 
 ### Start here
 
 - **[Mammoth-FDM-MODs](https://github.com/mammoth-3D/Mammoth-FDM-MODs)** — Explore the main collection of designs and modification files.
-- **[Documentation](https://github.com/mammoth-3D/docs)** — Find project documentation and build information.
+- **[Documentation](https://docs.mammoth-3d.ch)** — Find project documentation and build information.
 - **[Community Mods](https://github.com/mammoth-3D/mammoth-3D-UserMods)** — Explore community contributions.
 - **[Marine Aquarium](https://github.com/mammoth-3D/Marine-Aquarium)** — Discover our 3D-printable aquarium equipment projects.
 
@@ -36,4 +36,4 @@ Check each project's documentation for supported configurations, hardware requir
 
 ### Support mammoth-3D
 
-Learn more about supporting development and our release approach in **[How Your Support Helps Mammoth3D](https://github.com/mammoth-3D/How-Your-Support-Helps-Mammoth3D)**.
+Learn more about supporting development and our release approach in **[How Your Support Helps mammoth-3D](https://github.com/mammoth-3D/How-Your-Support-Helps-Mammoth3D)**.
